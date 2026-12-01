@@ -1,4 +1,4 @@
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/conflicted_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/conflicted/conflicted_{{ version }}.tar.gz
-  sha256: c99b86bb52da3e7d1f4d96d70c77304d0434db5bd906edd8d743e89ac9223088
+  sha256: df683487b96d1b1683df2df75be85ff946d3e9cb75a9bf9e20aa63944deb4f25
 
 build:
-  number: 3
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
@@ -42,10 +42,10 @@ about:
   dev_url: https://github.com/r-lib/conflicted
   doc_url: https://conflicted.r-lib.org/reference/index.html
   license: MIT
-  summary: R's default conflict management system gives the most recently loaded package precedence. This can make it hard to detect conflicts,  particularly when they arise because a package update creates ambiguity that did not previously exist. 'conflicted' takes a different approach,  making every conflict an error and
-    forcing you to choose which function  to use.
+  summary: R's default conflict management system gives the most recently loaded package precedence. This can make it hard to detect conflicts,  particularly when they arise because a package update creates ambiguity that did not previously exist. 'conflicted' takes a different approach,  making every conflict an error
+    and forcing you to choose which function  to use.
   license_family: MIT
-  license_file: 
+  license_file:
     - {{ environ["PREFIX"] }}/lib/R/share/licenses/MIT
     - LICENSE
 
