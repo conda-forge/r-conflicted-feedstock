@@ -3,7 +3,7 @@
 
 package:
   name: r-conflicted
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: df683487b96d1b1683df2df75be85ff946d3e9cb75a9bf9e20aa63944deb4f25
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
